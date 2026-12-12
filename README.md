@@ -17,3 +17,5 @@ cat /output/entry.txt
 
 The program writes the one-line pitch to `$OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`), creating the directory if needed.
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-bryanphan-pitch-your-worst-side-project-50de6e41).
